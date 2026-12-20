@@ -1,0 +1,92 @@
+:root {
+  --dark: #20251f;
+  --muted: #6d746b;
+  --accent: #d56b35;
+  --cream: #fbf8f2;
+  --white: #fff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; color: var(--dark); background: var(--white); line-height: 1.6; }
+a { color: inherit; text-decoration: none; }
+img { display: block; width: 100%; object-fit: cover; }
+.container { width: min(1120px, 90%); margin: auto; }
+.site-header { background: #fff; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 18px #0000000c; }
+.navbar { min-height: 76px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: 'Playfair Display', serif; font-size: 1.65rem; font-weight: 700; }
+.logo span { color: var(--accent); }
+.nav-links { list-style: none; display: flex; align-items: center; gap: 30px; font-size: .94rem; }
+.nav-links a:hover { color: var(--accent); }
+.nav-links .nav-button { background: var(--accent); color: white; padding: 11px 18px; border-radius: 5px; }
+.nav-links .nav-button:hover { color: white; background: #b95627; }
+.menu-toggle { display: none; border: 0; background: none; font-size: 1.7rem; cursor: pointer; }
+.hero { min-height: 590px; position: relative; display: flex; align-items: center; color: white; background: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=90') center/cover; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, #151a16e8, #151a1660 65%, #151a1620); }
+.hero-content { position: relative; padding: 90px 0; }
+.eyebrow { color: var(--accent); font-weight: 700; font-size: .75rem; letter-spacing: 2.5px; margin-bottom: 13px; }
+.hero .eyebrow { color: #ffc49f; }
+h1, h2, h3 { font-family: 'Playfair Display', serif; line-height: 1.15; }
+h1 { font-size: clamp(3rem, 6vw, 5.2rem); max-width: 700px; }
+h1 span { color: #ffc49f; }
+.hero-copy { max-width: 480px; margin: 22px 0 30px; color: #f0eee9; font-size: 1.05rem; }
+.button { display: inline-block; border: 0; border-radius: 5px; padding: 14px 23px; background: var(--accent); color: white; font: inherit; font-weight: 700; cursor: pointer; transition: .2s; }
+.button:hover { background: #b95627; transform: translateY(-2px); }
+.section { padding-top: 90px; padding-bottom: 90px; }
+.section-heading { text-align: center; margin: 0 auto 42px; }
+.section-heading h2, .booking-copy h2 { font-size: clamp(2.1rem, 4vw, 3rem); margin-bottom: 12px; }
+.section-heading > p:last-child { color: var(--muted); }
+.menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.menu-card { border: 1px solid #eeeae3; border-radius: 9px; overflow: hidden; background: white; }
+.menu-card img { height: 225px; }
+.menu-info { display: flex; justify-content: space-between; gap: 16px; padding: 20px; }
+.menu-info h3 { font-size: 1.35rem; margin-bottom: 5px; }
+.menu-info p { color: var(--muted); font-size: .92rem; }
+.menu-info strong { color: var(--accent); white-space: nowrap; }
+.menu-note { color: var(--muted); text-align: center; font-size: .8rem; margin-top: 20px; }
+.gallery-section { background: var(--cream); padding: 85px 0; }
+.gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+.gallery-grid img { height: 250px; border-radius: 8px; }
+.booking-section { background: #20251f; color: white; padding: 90px 0; }
+.booking-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+.booking-copy h2 { max-width: 470px; }
+.booking-copy > p:not(.eyebrow) { color: #c8cec5; max-width: 440px; margin: 18px 0 35px; }
+.contact-mini { display: flex; gap: 15px; align-items: center; margin-top: 22px; }
+.contact-mini > span { color: #ffc49f; font-size: 1.5rem; }
+.contact-mini p { color: #c8cec5; font-size: .92rem; }
+.booking-form { background: white; color: var(--dark); padding: 32px; border-radius: 10px; }
+.booking-form h3 { font-size: 1.8rem; margin-bottom: 22px; }
+.booking-form label { display: block; font-size: .86rem; font-weight: 600; margin: 13px 0 6px; }
+.booking-form input, .booking-form select, .booking-form textarea { width: 100%; padding: 12px; border: 1px solid #dddcd7; border-radius: 5px; font: inherit; background: #fff; }
+.booking-form input:focus, .booking-form select:focus, .booking-form textarea:focus { outline: 2px solid #e9a17b; border-color: transparent; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-button { width: 100%; margin-top: 20px; }
+.form-message { min-height: 24px; color: #287548; font-weight: 600; margin-top: 12px; }
+.booking-form small { color: var(--muted); font-size: .75rem; }
+.contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; }
+.contact-grid div { border-left: 3px solid var(--accent); padding-left: 15px; }
+.contact-grid span { display: block; color: var(--muted); font-size: .72rem; letter-spacing: 1.5px; margin-bottom: 8px; }
+.contact-grid strong { font-size: .95rem; }
+.footer { background: #171b17; color: #e8e8e2; padding: 25px 0; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.footer p, .footer-inner > a:last-child { color: #bfc4bb; font-size: .85rem; }
+.footer .logo { color: white; }
+@media (max-width: 760px) {
+  .menu-toggle { display: block; }
+  .nav-links { display: none; position: absolute; top: 76px; left: 0; right: 0; background: white; padding: 20px 5%; flex-direction: column; align-items: stretch; gap: 18px; box-shadow: 0 8px 12px #00000012; }
+  .nav-links.open { display: flex; }
+  .nav-links .nav-button { display: inline-block; text-align: center; }
+  .hero { min-height: 520px; }
+  .menu-grid, .booking-layout { grid-template-columns: 1fr; }
+  .booking-layout { gap: 40px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid img { height: 190px; }
+  .contact-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-inner { flex-direction: column; text-align: center; }
+}
+@media (max-width: 430px) {
+  .section, .gallery-section, .booking-section { padding-top: 65px; padding-bottom: 65px; }
+  .menu-info { padding: 15px; }
+  .menu-card img { height: 180px; }
+  .booking-form { padding: 22px; }
+  .contact-grid { grid-template-columns: 1fr; }
+}

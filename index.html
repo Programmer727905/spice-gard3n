@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Spice Garden Restaurant. Explore our menu and enquire about a table.">
+  <title>Spice Garden | Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#home">Spice<span>Garden</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-button" href="#booking">Enquire Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">GOOD FOOD · GOOD MOOD</p>
+        <h1>Fresh flavours.<br><span>Beautiful moments.</span></h1>
+        <p class="hero-copy">A welcoming place for delicious food, warm service and memorable meals.</p>
+        <a class="button" href="#menu">Explore our menu</a>
+      </div>
+    </section>
+
+    <section class="section container" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">MADE WITH CARE</p>
+        <h2>Our popular menu</h2>
+        <p>Discover a few guest favourites from our kitchen.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85" alt="Freshly baked pizza">
+          <div class="menu-info"><div><h3>Garden Pizza</h3><p>Fresh vegetables, herbs and mozzarella.</p></div><strong>₹249</strong></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Cheese burger with fries">
+          <div class="menu-info"><div><h3>Classic Burger</h3><p>Grilled patty, lettuce and house sauce.</p></div><strong>₹199</strong></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=85" alt="Grilled food platter">
+          <div class="menu-info"><div><h3>Grill Platter</h3><p>A tasty selection fresh from the grill.</p></div><strong>₹329</strong></div>
+        </article>
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=85" alt="Sweet dessert">
+          <div class="menu-info"><div><h3>Chef's Dessert</h3><p>A sweet finish to your meal.</p></div><strong>₹149</strong></div>
+        </article>
+      </div>
+      <p class="menu-note">Sample menu for this demo. Update dishes and prices to match your restaurant.</p>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A FEAST FOR THE EYES</p>
+          <h2>Food gallery</h2>
+          <p>Take a look at the flavours waiting for you.</p>
+        </div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=900&q=85" alt="Colourful fresh salad">
+          <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=85" alt="Fresh dessert">
+          <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=900&q=85" alt="Restaurant meal">
+          <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=900&q=85" alt="Delicious plated food">
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-copy">
+          <p class="eyebrow">YOUR TABLE IS WAITING</p>
+          <h2>Plan your next meal with us.</h2>
+          <p>Send us a table enquiry and our team will get back to you to confirm availability.</p>
+          <div class="contact-mini"><span>☎</span><div><strong>Call us</strong><p>+91 98765 43210</p></div></div>
+          <div class="contact-mini"><span>⌖</span><div><strong>Visit us</strong><p>12 Food Street, Hyderabad, Telangana</p></div></div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <h3>Table enquiry</h3>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" pattern="[0-9+() -]{10,15}" required>
+          <div class="form-row">
+            <div><label for="date">Date</label><input id="date" name="date" type="date" required></div>
+            <div><label for="guests">Guests</label><select id="guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option></select></div>
+          </div>
+          <label for="message">Additional message (optional)</label>
+          <textarea id="message" name="message" rows="3" placeholder="Any special request?"></textarea>
+          <button class="button form-button" type="submit">Send enquiry</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+          <small>Demo form: it shows a confirmation on this page but does not send or store bookings.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-section section container" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">COME SAY HELLO</p>
+        <h2>Contact us</h2>
+        <p>We would love to welcome you.</p>
+      </div>
+      <div class="contact-grid">
+        <div><span>PHONE</span><strong>+91 98765 43210</strong></div>
+        <div><span>EMAIL</span><strong>hello@spicegarden.example</strong></div>
+        <div><span>ADDRESS</span><strong>12 Food Street, Hyderabad, Telangana</strong></div>
+        <div><span>OPENING HOURS</span><strong>Mon–Sun · 11:00 AM–10:30 PM</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="logo" href="#home">Spice<span>Garden</span></a><p>© <span id="year"></span> Spice Garden. Demo restaurant website.</p><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
